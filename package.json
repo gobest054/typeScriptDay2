@@ -1,0 +1,21 @@
+{
+  "name": "labstart",
+  "version": "1.0.0",
+  "description": "",
+  "main": "Lab3.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "@types/react": "^19.1.10",
+    "react": "^19.1.1"
+  }
+}
